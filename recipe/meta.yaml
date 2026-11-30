@@ -1,5 +1,5 @@
 {% set name = "sqlakeyset" %}
-{% set version = "2.0.1787969905" %}
+{% set version = "2.0.1796008381" %}
 
 package:
   name: {{ name|lower }}
@@ -7,7 +7,7 @@ package:
 
 source:
   url: https://files.pythonhosted.org/packages/source/{{ name[0] }}/{{ name }}/sqlakeyset-{{ version }}.tar.gz
-  sha256: aade1e9cd75d47d01ee486b327d83b59b16e78443aa432189d34185e347d7ed4
+  sha256: 2f3b93b65884be34b0994797cb2005aa4c9e6d5306543a23988829032f7e72a8
 
 build:
   number: 0
